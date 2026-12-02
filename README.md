@@ -1,5 +1,7 @@
 # QA Agent
 
+> ⚠️ **Deprecated.** `qa-agent` is no longer maintained and will receive no further updates. It has been replaced by [Understudy](https://understudy.jeffawe.dev/) (`@jeffawe/understudy` on npm), a different and better approach to end-to-end testing.
+
 ![npm](https://img.shields.io/npm/v/qa-agent)
 ![license](https://img.shields.io/npm/l/qa-agent)
 ![build](https://img.shields.io/github/workflow/status/yourusername/qa-agent/CI)
