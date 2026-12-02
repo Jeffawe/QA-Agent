@@ -484,7 +484,7 @@ async function getCachedAgents(goal: string, detailed: boolean, endpoint: boolea
 }
 
 app.get('/', (req: Request, res: Response) => {
-    res.send('Welcome to QA-Agent! Go to https://www.qa-agent.site/ for more info.');
+    res.send('Welcome to QA-Agent! Go to https://qa-agent-react.vercel.app for more info.');
 });
 
 app.get('/monitor/:sessionId/:port', (req, res, next) => {

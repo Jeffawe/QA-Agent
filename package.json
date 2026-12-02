@@ -1,6 +1,6 @@
 {
   "name": "qa-agent",
-  "version": "2.3.2",
+  "version": "2.3.3",
   "description": "AI-powered QA agent using LLM models for automated testing and web interaction",
   "main": "dist/server.js",
   "type": "module",
@@ -28,7 +28,7 @@
   ],
   "author": "Jeffery Ozoekwe-Awagu",
   "license": "ISC",
-  "homepage": "https://www.qa-agent.site/",
+  "homepage": "https://qa-agent-react.vercel.app",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Jeffawe/QA-Agent"
